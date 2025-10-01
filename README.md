@@ -250,7 +250,7 @@ const hakanLearningPath = {
         cloud: "AWS Certified Developer Associate",
         devops: "Docker, Kubernetes, GitHub Actions",
         ai: "TensorFlow & PyTorch Basics",
-        mobile: "Flutter & Dart Language"
+       
     },
     goals: "Production-ready, scalable applications! 🚀"
 }
